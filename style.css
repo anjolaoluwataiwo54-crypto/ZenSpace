@@ -1,0 +1,80 @@
+:root {
+    --bg-color: #f0f2f5;
+    --text-color: #2d3436;
+    --container-bg: rgba(255, 255, 255, 0.7);
+    --accent-color: #6c5ce7;
+}
+
+[data-theme="dark"] {
+    --bg-color: #0f0c29;
+    --text-color: #dfe6e9;
+    --container-bg: rgba(0, 0, 0, 0.4);
+    --accent-color: #a29bfe;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.5s ease;
+    overflow: hidden;
+}
+
+/* Glassmorphism Container */
+.container {
+    background: var(--container-bg);
+    backdrop-filter: blur(15px);
+    padding: 3rem;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    z-index: 10;
+    max-width: 400px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Animated Orbs */
+.orb {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index: 1;
+    animation: float 10s infinite alternate ease-in-out;
+}
+
+.orb-1 {
+    width: 300px;
+    height: 300px;
+    background: #a29bfe;
+    top: -50px;
+    left: -50px;
+}
+
+.orb-2 {
+    width: 250px;
+    height: 250px;
+    background: #81ecec;
+    bottom: -50px;
+    right: -50px;
+    animation-delay: -2s;
+}
+
+@keyframes float {
+    from { transform: translate(0, 0); }
+    to { transform: translate(50px, 100px); }
+}
+
+.main-btn {
+    background: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+}

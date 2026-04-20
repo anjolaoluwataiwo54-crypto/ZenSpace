@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenSpace Pro | Find Your Focus</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="orb orb-1" aria-hidden="true"></div>
+    <div class="orb orb-2" aria-hidden="true"></div>
+
+    <main class="container">
+        <header class="top-bar">
+            <button id="theme-toggle" class="icon-btn" onclick="toggleTheme()" aria-label="Toggle Dark Mode">
+                <i class="fas fa-moon"></i>
+            </button>
+        </header>
+        
+        <section class="quote-area">
+            <h1 id="quote">"Press the button to find your focus."</h1>
+            <p id="author">— The Universe</p>
+        </section>
+        
+        <footer class="actions">
+            <button class="main-btn" onclick="generateZen()">
+                <i class="fas fa-wind"></i> New Vibe
+            </button>
+            <button class="icon-btn" onclick="copyQuote()" title="Copy Quote" aria-label="Copy to clipboard">
+                <i class="fas fa-copy"></i>
+            </button>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
